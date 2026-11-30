@@ -1,94 +1,69 @@
 {
-  "generated_at": "2026-11-30T10:00:11Z",
+  "generated_at": "2026-11-30T23:28:44Z",
   "model": "gemma-4-26b-a4b-it",
   "source": "Open-Meteo live telemetry + Windfyre ML baseline",
   "cities": {
     "bengaluru-nandini-layout": {
       "status": "ok",
-      "summary": "Bengaluru is experiencing mostly clear to partly cloudy skies with moderate wind gusts and low humidity.",
-      "current_conditions": "Temperature is 26.0C with 31% humidity, wind speed 9.8 km/h at 60 degrees, and gusts up to 27.0 km/h.",
-      "baseline_comparison": "Current conditions show lower humidity than the baseline, while temperature and wind speed are near typical levels.",
-      "next_24h_outlook": "Expect a mix of clear, partly cloudy, and overcast-like conditions with temperatures around 20.6C and lower wind speeds.",
-      "next_7d_outlook": "The week ahead shows variable weather, with a peak in precipitation and wind gusts on Dec 2nd, followed by calmer, drierer conditions.",
+      "summary": "Bengaluru is experiencing clear skies with moderate wind and high humidity. Recent precipitation has subsided.",
+      "current_conditions": "Temperature is 16.3C with 88% humidity, clear skies, and wind speed of 9.2 km/h at 70 degrees.",
+      "baseline_comparison": "Recent observations show higher precipitation and humidity than the ML baseline, with wind speeds generally following the baseline.",
+      "next_24h_outlook": "Expect clear skies and moderate wind, with temperatures around 21.7C and humidity around 69.2%.",
+      "next_7d_outlook": "The next 7 days will see a mix of varying weather codes, with temperatures between 22.3C and 23.4C and humidity decreasing over the week.",
       "anomalies": [
         {
           "type": "precipitation",
           "severity": "medium",
-          "timeframe": "2026-11-24 to 2026-11-25",
-          "description": "Significant precipitation observed on Nov 24 and 25, exceeding the baseline. "
-        },
-        {
-          "type": "wind",
-          "severity": "low",
-          "timeframe": "2026-12-02",
-          "description": "Wind gusts are forecasted to reach 45.7 km/h, which is higher than the baseline. "
-        },
-        {
-          "type": "temperature",
-          "severity": "low",
-          "timeframe": "2026-11-23",
-          "description": "Temperature was slightly higher than the baseline on Nov 23. "
+          "timeframe": "Recent observations (Nov 24-25)",
+          "description": "Significant precipitation observed on Nov 24 and 25, exceeding the ML baseline. "
         },
         {
           "type": "humidity",
           "severity": "low",
-          "timeframe": "2026-11-23",
-          "description": "Humidity was notably lower than the baseline on Nov 23. "
-        },
-        {
-          "type": "weather",
-          "severity": "low",
-          "timeframe": "2026-11-24 to 2026-11-26",
-          "description": "Various weather codes indicating mixed conditions, including light rain and overcast. "
-        },
-        {
-          "type": "wind",
-          "severity": "low",
-          "timeframe": "2026-12-02",
-          "description": "Humidity is forecasted to be 84.1% on Dec 2, which is higher than the baseline. "
+          "timeframe": "Recent observations (Nov 24-26)",
+          "description": "Humidity levels were consistently higher than the ML baseline during this period. "
         }
       ],
       "watch_items": [
-        "Wind gusts up to 45.7 km/h on Dec 2nd.",
-        "Precipitation of 4.1 mm on Dec 2nd."
+        "Wind gusts up to 41.4 km/h forecasted for Dec 02."
       ],
       "confidence": "medium",
-      "data_quality_note": "Forecasts are inherently uncertain; model validation data suggests reasonable accuracy for temperature and precipitation. ",
-      "updated_at": "2026-11-30T10:00:11Z"
+      "data_quality_note": "Forecasts are inherently uncertain; model validation data from 2025 shows moderate accuracy for wind and temperature. ",
+      "updated_at": "2026-11-30T23:28:44Z"
     },
     "nagamangala": {
       "status": "ok",
-      "summary": "Nagamangala is experiencing partly cloudy conditions with moderate wind gusts and low humidity.",
-      "current_conditions": "Temperature is 27.3C with 28% humidity, wind speed 13.4 km/h at 43 degrees, and gusts up to 28.8 km/h.",
-      "baseline_comparison": "Recent observations show higher temperatures and lower humidity compared to the ML baseline.",
-      "next_24h_outlook": "Expect a temperature drop to 21.4C and lower wind speeds, with humidity around 58.8%.",
-      "next_7d_outlook": "The 7-day forecast shows temperatures between 22.1C and 23.6C, with variable cloud cover and minimal precipitation.",
+      "summary": "Nagamangala weather analysis shows a period of variable cloudiness and light to moderate wind, with recent precipitation levels below the ML baseline.",
+      "current_conditions": "Current temperature is 16.8C with 89% humidity and calm-to-light winds (0.9 km/h) under clear skies (weather code 0).",
+      "baseline_comparison": "Recent observations show lower than baseline precipitation and humidity levels, with wind speeds generally aligning with the ML baseline.",
+      "next_24h_outlook": "The next 24 hours are expected to have a0.0mm precipitation, 22.3C average temperature, 64.8% humidity, and light to moderate winds.",
+      "next_7d_outlook": "The 7-day forecast indicates a trend of variable cloudiness and low precipitation, with temperatures around 23C and humidity levels between 58% and 73%.",
       "anomalies": [
         {
-          "type": "temperature",
-          "severity": "low",
-          "timeframe": "Recent observations",
-          "description": "Average temperatures have been slightly higher than the ML baseline over the last week."
+          "type": "precipitation",
+          "severity": "high",
+          "timeframe": "2026-11-24",
+          "description": "Observed precipitation of 13.5mm was significantly higher than the ML baseline of 0.9mm."
+        },
+        {
+          "type": "wind",
+          "severity": "medium",
+          "timeframe": "2026-11-25",
+          "description": "Wind gusts reached 35.6 km/h, which is higher than typical local baseline patterns."
         },
         {
           "type": "humidity",
           "severity": "low",
-          "timeframe": "Recent observations",
-          "description": "Early in the week, humidity levels were significantly lower than the baseline."
-        },
-        {
-          "type": "precipitation",
-          "severity": "medium",
-          "timeframe": "2026-11-24",
-          "description": "A significant precipitation event occurred on Nov 24 with 13.5mm of rain."
+          "timeframe": "2thoughtful_observation",
+          "description": "Recent humidity levels have fluctuated between 58% and 88% over the last week."
         }
       ],
       "watch_items": [
-        "Wind gusts up to 38.5 km/h expected on Dec 02."
+        "Monitor for variable cloudiness and light rain showers."
       ],
       "confidence": "medium",
-      "data_quality_note": "Forecasts are subject to uncertainty; model validation shows a temperature MAE of 1.16C and wind speed MAE of 3.1 km/h.",
-      "updated_at": "2026-11-30T10:00:11Z"
+      "data_quality_note": "Forecasts are subject to uncertainty; model validation shows a temperature MAE of 1.16C and precipitation MAE of 0.14mm.",
+      "updated_at": "2026-11-30T23:28:44Z"
     }
   }
 }
