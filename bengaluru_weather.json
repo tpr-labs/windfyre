@@ -5,7 +5,7 @@
     "longitude": 77.5946,
     "elevation_m": 920,
     "timezone": "Asia/Kolkata",
-    "last_updated": "2026-12-06T02:42:38.950003+05:30",
+    "last_updated": "2026-12-06T14:09:25.422105+05:30",
     "total_days": 7645,
     "source": "Open-Meteo Historical Archive & Forecast API"
   },
@@ -114672,18 +114672,18 @@
     },
     {
       "date": "2026-12-06",
-      "temp_max": 27.7,
-      "temp_min": 18.1,
-      "temp_mean": 22.6,
+      "temp_max": 28.5,
+      "temp_min": 18.0,
+      "temp_mean": 22.8,
       "precipitation_mm": 0.0,
-      "wind_speed_max": 10.4,
-      "wind_gusts_max": 30.6,
-      "wind_direction_deg": 57,
-      "humidity_mean": 56,
-      "pressure_msl": 1014.7,
-      "solar_radiation": 18.2,
-      "cloud_cover": 82,
-      "evapotranspiration": 4.44
+      "wind_speed_max": 11.2,
+      "wind_gusts_max": 32.4,
+      "wind_direction_deg": 60,
+      "humidity_mean": 59,
+      "pressure_msl": 1014.8,
+      "solar_radiation": 20.0,
+      "cloud_cover": 81,
+      "evapotranspiration": 4.65
     }
   ]
 }
