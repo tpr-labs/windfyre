@@ -5,8 +5,8 @@
     "unit": "INR per Quintal (100 kg)",
     "nuts_per_quintal_copra": 700,
     "history_start": "2022-01-01",
-    "last_updated": "2026-12-07",
-    "total_days": 1802,
+    "last_updated": "2026-12-08",
+    "total_days": 1803,
     "source": "Krishimaratavahini (Govt. of Karnataka) / Coconut Development Board (CDB)"
   },
   "data": [
@@ -18029,6 +18029,16 @@
       "per_nut_inr": 45.14,
       "arrivals_qtl": 381.2,
       "copra_ref_qtl": 23699
+    },
+    {
+      "date": "2026-12-08",
+      "min_price": 30447,
+      "max_price": 32485,
+      "modal_price": 31653,
+      "per_kg_inr": 316.53,
+      "per_nut_inr": 45.22,
+      "arrivals_qtl": 425.3,
+      "copra_ref_qtl": 23740
     }
   ]
 }
