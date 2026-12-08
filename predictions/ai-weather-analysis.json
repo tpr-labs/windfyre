@@ -1,63 +1,76 @@
 {
-  "generated_at": "2026-12-06T18:01:17Z",
+  "generated_at": "2026-12-08T23:38:51Z",
   "model": "gemma-4-26b-a4b-it",
   "source": "Open-Meteo live telemetry + Windfyre ML baseline",
   "cities": {
     "bengaluru-nandini-layout": {
       "status": "ok",
-      "summary": "Bengaluru is experiencing mild temperatures and low precipitation, with recent observations showing lower humidity than the ML baseline.",
-      "current_conditions": "Temperature is 19.1C with 63% humidity and wind speeds of 9.8 km/h from the NE.",
-      "baseline_comparison": "Recent observations show lower humidity levels compared to the ML baseline, while wind and temperature remain relatively stable.",
-      "next_24h_outlook": "Expect mild temperatures around 22.2C and low humidity, with wind speeds around 10 km/h.",
-      "next_7d_outlook": "The next 7 days will see consistent temperatures around 21.7C to 22.0C and decreasing humidity levels, with wind speeds slightly increasing.",
+      "summary": "Bengaluru is experiencing cooler temperatures and lower humidity than the baseline, with moderate wind speeds and no immediate precipitation.",
+      "current_conditions": "Current temperature is 15.5C with 85% humidity and wind speeds of 9.5 km/h from the East-North-East.",
+      "baseline_comparison": "Current temperature is 3.7C below baseline and humidity is at baseline levels.",
+      "next_24h_outlook": "The next 24 hours will see temperatures around 21.8C with wind gusts up to 40.0 km/h and no precipitation.",
+      "next_7d_outlook": "The next 7 days will see a warming trend with temperatures rising to 25.4C and humidity levels remaining low.",
       "anomalies": [
         {
+          "type": "temperature",
+          "severity": "medium",
+          "timeframe": "recent_observations",
+          "description": "Recent temperatures have been consistently lower than the ML baseline. "
+        },
+        {
           "type": "humidity",
-          "severity": "low",
-          "timeframe": "Recent observations",
-          "description": "Observed humidity levels have been consistently lower than the ML baseline. "
+          "severity": "medium",
+          "timeframe": "forecast_period",
+          "description": "Forecasted humidity levels are significantly lower than the ML baseline. "
         },
         {
           "type": "precipitation",
           "severity": "low",
-          "timeframe": "Recent observations",
-          "description": "Observed precipitation is significantly lower than the ML baseline. "
-        },
-        {
-          "type": "wind",
-          "severity": "low",
-          "timeframe": "Next 7 days",
-          "description": "Wind speeds and gusts are forecast to be slightly higher than the ML baseline. "
+          "timeframe": "forecast_period",
+          "description": "Forecasted precipitation is zero, which is lower than the ML baseline. "
         }
       ],
       "watch_items": [
-        "Low humidity levels forecast for the upcoming week."
+        "Wind gusts up to 40 km/h forecasted for Dec 9.",
+        "Temperature warming trend over the next week."
       ],
       "confidence": "medium",
-      "data_quality_note": "Forecasts are inherently uncertain; model validation data is provided for context.",
-      "updated_at": "2026-12-06T18:01:17Z"
+      "data_quality_note": "Forecasts are subject to uncertainty due to model validation metrics. ",
+      "updated_at": "2026-12-08T23:38:51Z"
     },
     "nagamangala": {
       "status": "ok",
-      "summary": "Nagamangala is experiencing clear skies with moderate wind and mild temperatures, showing lower humidity than the baseline.",
-      "current_conditions": "Temperature is 19.5C with 64% humidity, clear skies, and wind speeds of 9.0 km/h at 5 degrees.",
-      "baseline_comparison": "Recent observations show lower humidity and precipitation levels compared to the ML baseline.",
-      "next_24h_outlook": "Expect mild temperatures around 22.4C and moderate wind speeds of 7.2 km/h with varying cloud cover.",
-      "next_7d_outlook": "The next 7 days will see consistent mild temperatures between 21.2C and 22.2C, with low humidity and dry conditions.",
+      "summary": "Nagamangala is experiencing cooler temperatures and lower humidity than the baseline, with light winds and clear skies.",
+      "current_conditions": "Temperature is 14.7C with 84% humidity and light winds from the NNW at 3.0 km/h.",
+      "baseline_comparison": "Current temperature is 4.9C below baseline and humidity is at baseline levels.",
+      "next_24h_outlook": "Temperatures are expected to rise to 21.5C with variable cloud cover and wind gusts up to 33.8 km/h.",
+      "next_7d_outlook": "The next week will see temperatures between 21.4C and 24.0C, with decreasing wind speeds and humidity levels remaining low.",
       "anomalies": [
+        {
+          "type": "temperature",
+          "severity": "medium",
+          "timeframe": "Recent observations",
+          "description": "Recent daily average temperatures have been consistently lower than the ML baseline. "
+        },
         {
           "type": "humidity",
           "severity": "low",
           "timeframe": "Recent observations",
-          "description": "Average humidity has been consistently lower than the ML baseline over the past week."
+          "description": "Recent humidity levels have been consistently lower than the ML baseline. "
+        },
+        {
+          "type": "precipitation",
+          "severity": "low",
+          "timeframe": "description",
+          "description": "Total precipitation is significantly lower than the ML baseline for the period. "
         }
       ],
       "watch_items": [
-        "Dry weather patterns continue."
+        "Wind gusts up to 33.8 km/h expected today."
       ],
-      "confidence": "high",
-      "data_quality_note": "Data quality is high based on model validation metrics. Forecasts are inherently uncertain.",
-      "updated_at": "2026-12-06T18:01:17Z"
+      "confidence": "medium",
+      "data_quality_note": "Forecasts are subject to uncertainty due to model validation metrics. ",
+      "updated_at": "2026-12-08T23:38:51Z"
     }
   }
 }
