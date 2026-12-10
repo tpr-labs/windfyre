@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-09T12:59:03Z",
+  "generated_at": "2026-12-10T04:20:08Z",
   "model": "gemma-4-26b-a4b-it",
   "source": "Open-Meteo live telemetry + Windfyre ML baseline",
   "cities": {
     "bengaluru-nandini-layout": {
       "status": "ok",
-      "summary": "Bengaluru is experiencing clear skies with moderate wind gusts and significantly lower humidity than the baseline.",
-      "current_conditions": "Current temperature is 24.3C with 46% humidity, clear skies, and wind gusts of 32.0 km/h from the east.",
-      "baseline_comparison": "Recent observations show much lower humidity levels compared to the ML baseline, while temperature and wind remain relatively stable.",
-      "next_24h_outlook": "Expect continued clear skies and moderate wind gusts up to 40 km/h, with humidity remaining below the baseline.",
-      "next_7d_outlook": "The next week shows a warming trend with temperatures rising to 25.3C and decreasing wind speeds, alongside persistent low humidity.",
-      "anomalies": [
-        {
-          "type": "humidity",
-          "severity": "high",
-          "timeframe": "last 7 days",
-          "description": "Humidity levels have been consistently lower than the ML baseline throughout the week."
-        }
-      ],
-      "watch_items": [
-        "Monitor wind gusts reaching up to 40 km/h."
-      ],
-      "confidence": "medium",
-      "data_quality_note": "Forecasts are subject to uncertainty; model validation shows good accuracy for temperature and precipitation.",
-      "updated_at": "2026-12-09T12:59:03Z"
-    },
-    "nagamangala": {
-      "status": "ok",
-      "summary": "Nagamangala is experiencing lower than baseline humidity and slightly cooler temperatures, with moderate wind gusts.",
-      "current_conditions": "Current temperature is 24.8C with 38% humidity and wind speeds of 12.7 km/h from 113 degrees.",
-      "baseline_comparison": "Recent observations show humidity levels significantly below the ML baseline, while temperatures remain near baseline.",
-      "next_24h_outlook": "The next 24 hours will see temperatures around 21.7C and humidity near 55%, with moderate wind gusts up to 30.6 km/h.",
-      "next_7d_outlook": "The next 7 days will feature stable temperatures between 21.6C and 24.2C, decreasing wind speeds, and consistently low humidity.",
+      "summary": "Bengaluru is experiencing moderate wind gusts and lower than baseline humidity levels.",
+      "current_conditions": "Temperature is 22.4C with 49% humidity and wind gusts of 28.8 km/h from the east-northeast.",
+      "baseline_comparison": "Recent observations show significantly lower humidity compared to the ML baseline, while wind speeds and temperature are near baseline.",
+      "next_24h_outlook": "Expect continued moderate wind gusts up to 40.0 km/h and temperatures around 21.7C.",
+      "next_7d_outlook": "The next week will see a warming trend with temperatures rising to 24.7C and lower humidity levels.",
       "anomalies": [
         {
           "type": "humidity",
           "severity": "medium",
-          "timeframe": "Last 7 days",
-          "description": "Humidity has been consistently lower than the ML baseline throughout the week."
+          "timeframe": "last 7 days",
+          "description": "Humidity levels have consistently been lower than the ML baseline throughout the week."
         }
       ],
       "watch_items": [
-        "Monitor wind gusts up to 32.4 km/h expected in the next 48 hours."
+        "Wind gusts up to 40 km/h"
       ],
       "confidence": "medium",
-      "data_quality_note": "Forecast uncertainty is present due to variations in recent wind and humidity trends.",
-      "updated_at": "2026-12-09T12:59:03Z"
+      "data_quality_note": "Forecasts are subject to uncertainty; model validation shows reasonable accuracy for temperature and wind.",
+      "updated_at": "2026-12-10T04:20:08Z"
+    },
+    "nagamangala": {
+      "status": "ok",
+      "summary": "Nagamangala is experiencing clear skies with moderate wind and low humidity, deviating from historical baseline trends.",
+      "current_conditions": "Current temperature is 22.7C with 50% humidity and wind speeds of 6.9 km/h from the East-Northeast.",
+      "baseline_comparison": "Recent observations show significantly lower humidity and precipitation compared to the ML baseline.",
+      "next_24h_outlook": "Expect continued clear to partly cloudy skies with wind gusts up to 35.6 km/h.",
+      "next_7d_outlook": "The next week will feature stable temperatures between 21.6C and 24.2C with low humidity and minimal wind.",
+      "anomalies": [
+        {
+          "type": "humidity",
+          "severity": "medium",
+          "timeframe": "last 7 days",
+          "description": "Humidity levels have consistently remained below the ML baseline of approximately 70-79%."
+        }
+      ],
+      "watch_items": [
+        "Wind gusts up to 35.6 km/h expected today."
+      ],
+      "confidence": "medium",
+      "data_quality_note": "Forecast uncertainty is present due to variability in wind direction and humidity trends.",
+      "updated_at": "2026-12-10T04:20:08Z"
     }
   }
 }
