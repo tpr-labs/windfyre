@@ -1,95 +1,51 @@
 {
-  "generated_at": "2027-01-01T08:35:38Z",
+  "generated_at": "2027-01-01T17:37:13Z",
   "model": "gemma-4-26b-a4b-it",
   "source": "Open-Meteo live telemetry + Windfyre ML baseline",
   "cities": {
     "bengaluru-nandini-layout": {
       "status": "ok",
-      "summary": "Bengaluru is experiencing warmer than average temperatures and higher wind gusts compared to recent baseline trends.",
-      "current_conditions": "Current temperature is 28.4C with 32% humidity, wind speed 15.9 km/h from 96 degrees, and gusts up to 40.7 km/h.",
-      "baseline_comparison": "Recent observations show temperatures consistently above the ML baseline and wind speeds slightly higher than historical averages.",
-      "next_24h_outlook": "Expect continued overcast conditions with wind gusts around 40 km/h and temperatures averaging 22.4C.",
-      "next_7d_outlook": "The week ahead shows variable cloud cover and increasing precipitation, peaking at 6.3mm on January 7th.",
+      "summary": "Bengaluru is experiencing mild temperatures and moderate wind speeds with recent deviations in wind and temperature compared to historical baselines.",
+      "current_conditions": "Current temperature is 20.2C with 68% humidity, clear skies, and wind speeds of 11.4 km/h with gusts up to 24.8 km/h.",
+      "baseline_comparison": "Recent observations show temperatures consistently higher than the ML baseline, with wind speeds also slightly elevated.",
+      "next_24h_outlook": "The next 24 hours are expected to have average temperatures around 22.5C, moderate wind speeds, and no precipitation.",
+      "next_7d_outlook": "The upcoming week will see temperatures between 21.4C and 23.7C, with increasing precipitation and humidity towards the end of the week.",
       "anomalies": [
         {
           "type": "temperature",
-          "severity": "medium",
-          "timeframe": "recent observations",
-          "description": "Average temperatures have been consistently 1-2 degrees Celsius higher than the ML baseline."
-        },
-        {
-          "type": "wind",
-          "severity": "medium",
-          "timeframe": "next 24 hours",
-          "description": "Wind gusts are expected to remain elevated, reaching up to 40.7 km/h."
-        },
-        {
-          "type": "precipitation",
           "severity": "low",
-          "timeframe": "next 7 days",
-          "description": "Precipitation is forecast to increase significantly towards the end of the week."
+          "timeframe": "Last 7 days",
+          "description": "Average temperatures have been consistently higher than the ML baseline by approximately 1.5C."
         }
       ],
       "watch_items": [
-        "Elevated wind gusts",
-        "Increasing precipitation towards the end of the week"
+        "Increased precipitation and humidity expected towards the end of the week."
       ],
       "confidence": "medium",
-      "data_quality_note": "Forecast uncertainty is present due to variability in precipitation and wind models.",
-      "updated_at": "2027-01-01T08:35:38Z"
+      "data_quality_note": "Forecasts are subject to uncertainty; model validation shows reasonable accuracy for temperature and precipitation.",
+      "updated_at": "2027-01-01T17:37:13Z"
     },
     "nagamangala": {
       "status": "ok",
-      "summary": "Nagamangala is experiencing elevated wind speeds and gusts, with temperatures remaining relatively stable compared to recent baseline trends.",
-      "current_conditions": "Current temperature is 28.5C with 38% humidity and wind speeds of 17.7 km/h from 105 degrees, with gusts up to 35.3 km/h.",
-      "baseline_comparison": "Recent observations show wind speeds and direction deviate from the ML baseline, with higher wind speeds and more easterly/southeasterly directions.",
-      "next_24h_outlook": "The next 24 hours will see continued high wind speeds and gusts, with temperatures around 22.8C and humidity around 62.6%.",
-      "next_7d_outlook": "The 7-day forecast shows a mix of weather codes, varying humidity levels, and light precipitation in the latter half of the week, with temperatures between 21.3C and 23.9C.",
+      "summary": "Nagamangala is experiencing moderate wind speeds and stable temperatures, with recent observations showing higher wind directions than the baseline.",
+      "current_conditions": "Current temperature is 20.5C with 65% humidity and wind speeds of 9.6 km/h from 127 degrees.",
+      "baseline_comparison": "Recent observations show wind directions consistently higher than the ML baseline, while temperatures and precipitation remain relatively stable.",
+      "next_24h_outlook": "The next 24 hours will see temperatures around 22.8C with wind speeds of 11.3 km/h and no precipitation.",
+      "next_7d_outlook": "The next 7 days will feature varying wind speeds and temperatures between 21.1C and 23.8C, with light precipitation expected around January 6th and 7th.",
       "anomalies": [
         {
           "type": "wind",
-          "severity": "high",
-          "timeframe": "Current",
-          "description": "Wind speeds and gusts are significantly higher than recent baseline averages. "
-        },
-        {
-          "type": "temperature",
-          "severity": "low",
-          "timeframe": "Recent observations (Dec 25-31)",
-          "description": "Average temperatures have been consistently slightly above the ML baseline. "
-        },
-        {
-          "type": "precipitation",
-          "severity": "low",
-          "timeframe": "Jan 06-07",
-          "description": "Light precipitation is forecast-predicted for early next week. "
-        },
-        {
-          "type": "humidity",
-          "severity": "low",
-          "timeframe": "Jan 05-07",
-          "description": "Humidity levels are expected to most likely increase towards the end of the week. "
-        },
-        {
-          "type": "weather",
-          "severity": "low",
-          "timeframe": "Recent observations (Dec 25-31)[]",
-          "description": "Weather codes indicate a mix of mostly clear and partly cloudy/overcast-like conditions. "
-        },
-        {
-          "type": "weather",
-          "severity": "low",
-          "timeframe": "Recent_observation (Dec 06-07)[]",
-          "description": "Weather codes[] is a deviation from thecloudy/cloudy-like conditions. "
+          "severity": "medium",
+          "timeframe": "Last 7 days",
+          "description": "Wind direction has been consistently higher than the ML baseline, with average speeds of 6.5 to 11.3 km/h."
         }
       ],
       "watch_items": [
-        "High wind speeds and gusts.",
-        "Forecasted light precipitation in the latter half of the week."
+        "Wind speed fluctuations and light precipitation in the upcoming week."
       ],
       "confidence": "medium",
-      "data_quality_note": "Forecasts are inherently uncertain; model validation data is provided for context. ",
-      "updated_at": "2027-01-01T08:35:38Z"
+      "data_quality_note": "Forecasts are subject to uncertainty due to varying weather patterns and model validation metrics.",
+      "updated_at": "2027-01-01T17:37:13Z"
     }
   }
 }
