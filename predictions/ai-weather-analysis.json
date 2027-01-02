@@ -1,51 +1,70 @@
 {
-  "generated_at": "2027-01-01T17:37:13Z",
+  "generated_at": "2027-01-02T07:55:17Z",
   "model": "gemma-4-26b-a4b-it",
   "source": "Open-Meteo live telemetry + Windfyre ML baseline",
   "cities": {
     "bengaluru-nandini-layout": {
       "status": "ok",
-      "summary": "Bengaluru is experiencing mild temperatures and moderate wind speeds with recent deviations in wind and temperature compared to historical baselines.",
-      "current_conditions": "Current temperature is 20.2C with 68% humidity, clear skies, and wind speeds of 11.4 km/h with gusts up to 24.8 km/h.",
-      "baseline_comparison": "Recent observations show temperatures consistently higher than the ML baseline, with wind speeds also slightly elevated.",
-      "next_24h_outlook": "The next 24 hours are expected to have average temperatures around 22.5C, moderate wind speeds, and no precipitation.",
-      "next_7d_outlook": "The upcoming week will see temperatures between 21.4C and 23.7C, with increasing precipitation and humidity towards the end of the week.",
+      "summary": "Bengaluru is experiencing clear skies with elevated wind gusts and warmer than baseline temperatures.",
+      "current_conditions": "Current temperature is 27.6C with 33% humidity and wind gusts reaching 39.2 km/h from the east.",
+      "baseline_comparison": "Recent temperatures have consistently trended higher than the ML baseline, while humidity levels have been lower.",
+      "next_24h_outlook": "Expect continued clear skies and moderate wind speeds with gusts up to 39.2 km/h.",
+      "next_7d_outlook": "The week ahead shows a shift toward higher humidity and potential precipitation, specifically around Jan 6-8.",
+      "anomalies": [
+        {
+          "type": "temperature",
+          "severity": "high",
+          "timeframe": "Last 7 days",
+          "description": "Average temperatures have been consistently above the ML baseline."
+        },
+        {
+          "type": "wind",
+          "severity": "medium",
+          "timeframe": "Current",
+          "description": "Wind gusts are notably higher than recent average wind speeds."
+        }
+      ],
+      "watch_items": [
+        "Elevated wind gusts",
+        "Potential precipitation mid-week"
+      ],
+      "confidence": "medium",
+      "data_quality_note": "Forecasts are subject to model uncertainty; historical validation shows good accuracy for precipitation.",
+      "updated_at": "2027-01-02T07:55:17Z"
+    },
+    "nagamangala": {
+      "status": "ok",
+      "summary": "Nagamangala is experiencing clear skies with moderate wind speeds and gusts. Recent observations show slightly higher temperatures and wind than the ML baseline.",
+      "current_conditions": "Temperature is 28.0\u00b0C with 32% humidity and clear skies (weather code 0). Wind speed is 13.6 km/h from the east-southeast and gusts up to 29.9 km/h.",
+      "baseline_comparison": "Recent observations show temperatures slightly above the ML baseline and wind speeds slightly higher than historical averages.",
+      "next_24h_outlook": "The next 24 hours will see a temperature of 22.0\u00b0C, wind speeds of 8.8 km/h, and clear skies.",
+      "next_7d_outlook": "The 7-day forecast shows a mix of clear skies, clouds, and light precipitation, with temperatures around 21-24\u00b0C and humidity levels increasing towards the end of the week.",
       "anomalies": [
         {
           "type": "temperature",
           "severity": "low",
           "timeframe": "Last 7 days",
-          "description": "Average temperatures have been consistently higher than the ML baseline by approximately 1.5C."
-        }
-      ],
-      "watch_items": [
-        "Increased precipitation and humidity expected towards the end of the week."
-      ],
-      "confidence": "medium",
-      "data_quality_note": "Forecasts are subject to uncertainty; model validation shows reasonable accuracy for temperature and precipitation.",
-      "updated_at": "2027-01-01T17:37:13Z"
-    },
-    "nagamangala": {
-      "status": "ok",
-      "summary": "Nagamangala is experiencing moderate wind speeds and stable temperatures, with recent observations showing higher wind directions than the baseline.",
-      "current_conditions": "Current temperature is 20.5C with 65% humidity and wind speeds of 9.6 km/h from 127 degrees.",
-      "baseline_comparison": "Recent observations show wind directions consistently higher than the ML baseline, while temperatures and precipitation remain relatively stable.",
-      "next_24h_outlook": "The next 24 hours will see temperatures around 22.8C with wind speeds of 11.3 km/h and no precipitation.",
-      "next_7d_outlook": "The next 7 days will feature varying wind speeds and temperatures between 21.1C and 23.8C, with light precipitation expected around January 6th and 7th.",
-      "anomalies": [
+          "description": "Average temperatures have been slightly higher than the ML baseline. "
+        },
         {
           "type": "wind",
-          "severity": "medium",
+          "severity": "low",
           "timeframe": "Last 7 days",
-          "description": "Wind direction has been consistently higher than the ML baseline, with average speeds of 6.5 to 11.3 km/h."
+          "description": "Wind speeds and gusts have been slightly higher than the historical baseline. "
+        },
+        {
+          "type": "precipitation",
+          "severity": "low",
+          "timeframe": "Last 7 days",
+          "description": "Precipitation has been minimal, with only a small amount of rain recorded. "
         }
       ],
       "watch_items": [
-        "Wind speed fluctuations and light precipitation in the upcoming week."
+        "High humidity and light precipitation forecast for early next week."
       ],
       "confidence": "medium",
-      "data_quality_note": "Forecasts are subject to uncertainty due to varying weather patterns and model validation metrics.",
-      "updated_at": "2027-01-01T17:37:13Z"
+      "data_quality_note": "Forecasts are inherently uncertain and should be used with caution. Data quality is good based on model validation metrics.",
+      "updated_at": "2027-01-02T07:55:17Z"
     }
   }
 }
